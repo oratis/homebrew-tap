@@ -30,6 +30,11 @@ class Lisa < Formula
     system "npm", "install", "--omit=dev", "--no-audit", "--no-fund",
                              "--no-package-lock", "--ignore-scripts"
 
+    # npm installs these macOS helpers without the executable bit. The
+    # --ignore-scripts install skips Lisa's postinstall fix, and a shared
+    # installation may be read-only when a user opens a terminal.
+    chmod 0755, Dir["node_modules/node-pty/prebuilds/darwin-*/spawn-helper"]
+
     # IMPORTANT: completions must be installed BEFORE libexec.install Dir["*"]
     # because that move-step consumes the buildpath's `completions/` dir.
     bash_completion.install "completions/lisa.bash" => "lisa"
