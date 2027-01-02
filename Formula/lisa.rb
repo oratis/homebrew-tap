@@ -14,8 +14,8 @@ class Lisa < Formula
   # dist/ (compiled JS + 114 pixel-art mood portraits) so the formula doesn't
   # need to run `tsc` (which would require TypeScript devDependencies that
   # `npm install --global` skips).
-  url "https://registry.npmjs.org/@oratis/lisa/-/lisa-0.37.1.tgz"
-  sha256 "781e79ebe274c2ea42ed94a6c04d0d16a0e7f3a0411b4d654315acefaa7feaee"
+  url "https://registry.npmjs.org/@oratis/lisa/-/lisa-0.38.0.tgz"
+  sha256 "0a64381a6a2edf81f13ec3fb700cfb329ba4557dd5f7a5d511d34f4cb8afa806"
   license "MIT"
   head "https://github.com/oratis/LISA.git", branch: "main"
 
